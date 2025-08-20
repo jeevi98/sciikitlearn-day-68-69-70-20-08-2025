@@ -1,0 +1,11 @@
+Student_ID,Gender,Study_Hours,Attendance,Test_Score,Final_Grade
+1,Male,5,90,78,Pass
+2,Female,8,95,88,Pass
+3,Female,7,85,82,Pass
+4,Male,2,60,50,Fail
+5,Male,4,70,65,Pass
+6,Female,9,98,92,Pass
+7,Male,6,88,80,Pass
+8,Female,3,65,58,Fail
+9,Male,1,55,45,Fail
+10,Female,10,99,95,Pass
